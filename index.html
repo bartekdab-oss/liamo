@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Liamo – strona www jasna</title>
-<meta name="claude:search" content="Strona główna produktu Liamo: narzędzia do analizy rynku pierwotnego mieszkań dla zarządów, sprzedaży i marketingu firm deweloperskich. Jasna, biało-piaskowa strona produktowa z koralowym akcentem i zakładką cennika, z panelem aplikacji w sekcji powitalnej, przykładami alertów cenowych i cenami w dzielnicach Krakowa oraz osobną zakładką cennika z pakietami abonamentu. Landing page SaaS w stylu narzędzi do monitoringu.">
+<meta name="claude:search" content="Strona główna produktu Liamo: narzędzia do analizy rynku pierwotnego mieszkań dla zarządów, sprzedaży i marketingu firm deweloperskich. Jasna, biało-piaskowa strona produktowa z koralowym akcentem i panelem aplikacji w sekcji powitalnej, przykładami alertów cenowych i cenami w dzielnicach Krakowa oraz osobnymi zakładkami: moduł Sprzedaż, moduł Marketing i cennik z pakietami i tabelą porównania. Landing page SaaS w stylu narzędzi do monitoringu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
 <style>
@@ -45,7 +45,7 @@ nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:15px;f
 nav ul a{text-decoration:none}nav ul a:hover{color:var(--ink)}
 nav .row{margin-left:auto}
 nav .btn{min-height:42px;padding:0 18px;font-size:14px}
-@media(max-width:900px){nav ul{display:none}}
+@media(max-width:900px){nav .w{flex-wrap:wrap;row-gap:6px}nav ul{order:3;width:100%;overflow-x:auto;gap:20px;padding-bottom:4px}nav ul a{white-space:nowrap;display:inline-block;padding:6px 0}}
 @media(max-width:520px){nav .b2{display:none}}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:clamp(28px,4vw,64px);align-items:center}
@@ -192,6 +192,58 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 .jasna .dark .tu{background:var(--upS);color:var(--up)}.jasna .dark .td{background:var(--dnS);color:var(--dn)}.jasna .dark .tw{background:var(--wnS);color:var(--wn)}.jasna .dark .tn{background:var(--sunk);color:var(--ink)}
 .jasna .cta{background:var(--sand)}.jasna .cta form{background:#fff;box-shadow:var(--shf)}.jasna form .btn{background:var(--coral);color:#14151a}
 .jasna footer{background:#f6f3ee;color:var(--mut);border-top:1px solid var(--line)}.jasna footer .logo{color:var(--ink)}
+/* podstrony */
+.sub h1{max-width:18em}
+.sub .lead{margin-top:18px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.kp div{background:var(--card);border-radius:16px;padding:18px;box-shadow:var(--sh)}
+.kp b{display:block;font:700 clamp(28px,3vw,38px)/1 var(--d);letter-spacing:-.045em;white-space:nowrap}
+.kp span{display:block;color:var(--mut);font-size:14px;margin-top:8px}
+@media(max-width:760px){.kp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ex{border-left:3px solid var(--coral);padding:6px 0 6px 16px;color:var(--mut);font-style:italic;margin-top:18px}
+.more{display:inline-block;margin-top:20px;font-weight:700;color:var(--coral2);text-decoration:none}
+.more:hover{text-decoration:underline}
+.cmpL .li{grid-template-columns:minmax(0,1fr) auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{padding:6px 12px;border-radius:99px;background:var(--sunk);font-size:13px;font-weight:700}
+.chips span:first-child{background:var(--ink);color:var(--bg)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gal div{aspect-ratio:3/4;border-radius:14px;display:flex;align-items:flex-end;padding:12px;font-weight:700;font-size:13px;color:#f4f1ec;background:linear-gradient(160deg,#2a2d36,#14151a)}
+.gal div:nth-child(2){background:linear-gradient(160deg,#ff8a6b,#b83417)}
+.gal div:nth-child(3){background:linear-gradient(160deg,#c9b48f,#6b5a3c)}
+.chk .li{grid-template-columns:minmax(0,1fr) auto}
+.chk .li b{color:var(--up)}
+.dbox{background:var(--night);color:var(--onnight);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;margin-top:28px}
+.dbox .eye{color:#ff8a6b}.dbox h3{font-size:clamp(22px,2.4vw,28px);font-family:var(--d)}
+.dbox ul{margin:0;padding-left:18px;display:grid;gap:12px;color:#d9d6d0}.dbox li b{color:#fff}
+.dbox .ex{color:#c9c6c0;border-color:#ff6b4a}
+@media(max-width:860px){.dbox{grid-template-columns:minmax(0,1fr)}}
+/* tabela ról i cennik */
+.tbw{overflow-x:auto;margin-top:32px;border-radius:16px;background:var(--card);box-shadow:var(--sh)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:14px 16px;min-width:8em;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+.roles-t td:first-child{font-weight:700}
+.roles-t tr.hl td{background:var(--ink);color:var(--bg)}
+.cmp td:not(:first-child),.cmp th:not(:first-child){text-align:center}
+.cmp td.y{color:var(--coral2);font-weight:700}
+.cmp .rc{background:var(--csoft)}
+.cmp tr:last-child td{font-weight:700}
+.plans{grid-template-columns:repeat(4,minmax(0,1fr))}
+.plan .sub2{font-size:13px;color:var(--mut);margin-top:-12px}
+.plan .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.plan{position:relative}
+.price.txt{font-size:clamp(28px,2.6vw,34px);white-space:normal;line-height:1.05}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.boxes p{background:var(--night);color:#d9d6d0;border-radius:16px;padding:20px}
+.boxes b{color:#fff}
+@media(max-width:1100px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.boxes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.plans{grid-template-columns:minmax(0,1fr)}}
+.ff{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+textarea{font:16px var(--s);min-height:88px;padding:10px 14px;border-radius:8px;border:1.5px solid #8c8f99;background:#fff;color:#14151a;resize:vertical}
+.jasna .boxes p,.jasna .dbox{background:var(--sand);color:var(--ink)}.jasna .boxes b,.jasna .dbox li b{color:var(--ink)}.jasna .dbox ul{color:var(--mut)}.jasna .dbox .ex{color:var(--mut)}.jasna .dbox .eye{color:var(--coral2)}
 </style>
 </head>
 <body>
@@ -200,7 +252,7 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 <nav aria-label="Główna">
 <div class="w">
 <a class="logo" href="#top" aria-label="Liamo, strona główna"><svg viewBox="0 0 2884 820" style="--coral:#ff5a36"><use href="#lg"/></svg></a>
-<ul><li><a href="#sprzedaz">Sprzedaż</a></li><li><a href="#marketing">Marketing</a></li><li><a href="#zarzad">Zarząd</a></li><li><a href="#jak">Jak to działa</a></li><li><a href="#faq">Pytania</a></li><li><a href="#cennik">Cennik</a></li></ul>
+<ul><li><a href="#p-sprzedaz">Sprzedaż</a></li><li><a href="#p-marketing">Marketing</a></li><li><a href="#zarzad">Zarząd</a></li><li><a href="#jak">Jak to działa</a></li><li><a href="#cennik">Cennik</a></li><li><a href="#faq">Pytania</a></li></ul>
 <div class="row"><a class="btn b2" href="#demo">Zaloguj</a><a class="btn b1" href="#demo">Umów demo</a></div>
 </div>
 </nav>
@@ -260,6 +312,7 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 <li><div><h3>Tempo sprzedaży</h3><p>Widzisz, czy sprzedajesz szybciej, czy wolniej niż rynek obok.</p></div></li>
 <li><div><h3>Kontrola cennika</h3><p>Twoje ceny obok cen sąsiednich inwestycji w tym samym metrażu.</p></div></li>
 </ul>
+<a class="more" href="#p-sprzedaz">Zobacz moduł Sprzedaż →</a>
 </div>
 <div class="panel">
 <div class="ph"><strong>Największe obniżki w tygodniu</strong><small>od 4.12 do 14.12</small></div>
@@ -286,6 +339,7 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 <li><div><h3>Ceny z reklam</h3><p>„Mieszkania od … zł/m²” zestawione z realnym cennikiem.</p></div></li>
 <li><div><h3>Inspiracje i luki</h3><p>Widzisz, o czym nikt w Twojej dzielnicy jeszcze nie mówi.</p></div></li>
 </ul>
+<a class="more" href="#p-marketing">Zobacz moduł Marketing →</a>
 </div>
 <div class="panel">
 <div class="ph"><strong>Promocje na rynku</strong><small>31 inwestycji z aktywną promocją</small></div>
@@ -352,69 +406,162 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 <section class="band" id="dla-kogo">
 <div class="w">
 <p class="eye">Dla kogo</p>
-<h2>Jedno narzędzie, trzy działy<span class="k">.</span></h2>
-<div class="roles">
-<div class="ro"><h3>Zarząd</h3><p>Widzi pozycję firmy i ryzyka, zanim pokażą się w wynikach.</p></div>
-<div class="ro"><h3>Dyrektor sprzedaży</h3><p>Reaguje na ruchy cen konkurencji tego samego dnia.</p></div>
-<div class="ro"><h3>Marketing</h3><p>Planuje kampanie, znając promocje rywali w okolicy.</p></div>
+<h2>Liamo dla każdej roli w firmie<span class="k">.</span></h2>
+<div class="tbw"><table class="roles-t"><thead><tr><th>Grupa</th><th>Co ją boli</th><th>Co dostaje</th><th>Główny argument zakupu</th></tr></thead><tbody><tr class="hl"><td>Zarząd i właściciel</td><td>Decyzje o cenach i budowie podejmowane na przeczucie</td><td>Raport tygodniowy i obraz rynku</td><td>Marża i tempo sprzedaży pod kontrolą</td></tr><tr><td>Dyrektor sprzedaży</td><td>Brak szybkiej informacji o ruchach konkurencji</td><td>Tempo, kontrola cennika, alerty</td><td>Wcześniejsza i trafniejsza korekta cen</td></tr><tr><td>Handlowiec</td><td>Obiekcja „tam taniej” bez argumentów</td><td>Karta handlowca</td><td>Więcej domkniętych rozmów</td></tr><tr><td>Dyrektor marketingu</td><td>Kampanie podobne do konkurencji</td><td>Mapa przekazów, kalendarz promocji</td><td>Budżet wydany na wyróżnienie, nie na szum</td></tr><tr><td>Specjalista lub agencja</td><td>Godziny ręcznego przeglądania bibliotek reklam</td><td>Galeria reklam z filtrami</td><td>Benchmark na brief w 15 minut</td></tr></tbody></table></div>
+<div class="dbox">
+<div><p class="eye">Dla kogo: zarząd i właściciel</p><h3>Rynek w liczbach, w poniedziałek o 8:00.</h3><p class="ex">Przykład: „Sprzedajemy szybciej niż okolica: tygodniowo znika 2,8% naszej oferty, u konkurencji 0,3%.”</p></div>
+<ul>
+<li><b>Wiesz, czy sprzedajesz szybciej niż okolica.</b> Tempo Twoich inwestycji obok tempa konkurencji w promieniu 2 km, bez czekania na raport analityka.</li>
+<li><b>Chronisz marżę.</b> Widzisz, gdzie jesteś droższy od rynku i długo stoisz, a gdzie oddajesz pieniądze, sprzedając za tanio.</li>
+<li><b>Decyzje o nowych etapach opierasz na danych.</b> Które metraże schodzą, gdzie rośnie podaż, kto wchodzi z nową inwestycją.</li>
+</ul>
 </div>
 </div>
 </section>
 
-<section class="band sand" id="faq">
-<div class="w faq">
-<div><p class="eye">Pytania</p><h2>Krótko i konkretnie<span class="k">.</span></h2></div>
-<div>
-<details open><summary>Skąd pochodzą dane?</summary><p>Z cenników, które deweloperzy publikują na dane.gov.pl, i ze statusów lokali na ich stronach. Łączymy je po numerze lokalu i metrażu.</p></details>
-<details><summary>Jak często są aktualizowane?</summary><p>Codziennie. Gotowy obraz rynku jest o 6:30.</p></details>
-<details><summary>Jakie miasta obejmuje?</summary><p>Startujemy od Krakowa. Kolejne miasta dodajemy jako rozszerzenie.</p></details>
-<details><summary>Ile to kosztuje?</summary><p>Od 990 zł netto miesięcznie. Szczegóły w <a href="#cennik">cenniku</a>.</p></details>
-<details><summary>Czy muszę coś instalować?</summary><p>Nie. Liamo działa w przeglądarce.</p></details>
+
+</div>
+
+<div id="p-sprzedaz" hidden>
+<header class="band sub">
+<div class="w">
+<p class="eye">Moduł Sprzedaż</p>
+<h1>Wiedz, co robi konkurencja, zanim zobaczysz to w swojej sprzedaży<span class="k">.</span></h1>
+<p class="lead">Tempo sprzedaży, kontrola cennika, karta handlowca, alerty i raport tygodniowy. Przykłady na danych z Krakowa, stan na 14.12.2026.</p>
+<div class="kp">
+<div><b>11 050</b><span>lokali w cennikach, cena po cenie</span></div>
+<div><b>383</b><span>inwestycje pod stałą obserwacją</span></div>
+<div><b>1 110</b><span>lokali zniknęło z cenników od 13.11</span></div>
+<div><b>598</b><span>zmian cen od 4.12</span></div>
+</div>
+</div>
+</header>
+<section class="band sand" id="s-tempo">
+<div class="w feat">
+<div><p class="eye">Tempo sprzedaży</p><h2>Wiesz, kto sprzedaje szybciej i dlaczego.</h2><p class="lead" style="margin:16px 0 0">Liamo co tydzień porównuje, ile lokali znika z cenników Twoich inwestycji i inwestycji obok. Widzisz, które metraże schodzą najszybciej i za ile miesięcy konkurent wyprzeda etap.</p><p class="ex">Przykład: „W Krakowie najszybciej schodzą teraz lokale od 80 m²: 13,3% oferty w miesiąc. Sprawdź, ile masz ich w ofercie.”</p></div>
+<div class="panel"><div class="ph"><strong>Sprzedane lokale wg metrażu</strong><small>13.11–14.12</small></div><div class="bars"><div class="bar"><small>do 35 m²</small><i><s style="width:92%"></s></i><b>12,3%</b></div><div class="bar"><small>35–50 m²</small><i><s style="width:74%"></s></i><b>9,8%</b></div><div class="bar"><small>50–65 m²</small><i><s style="width:64%"></s></i><b>8,5%</b></div><div class="bar"><small>65–80 m²</small><i><s style="width:92%"></s></i><b>12,3%</b></div><div class="bar me"><small>od 80 m²</small><i><s style="width:100%"></s></i><b>13,3%</b></div></div><p class="src">Udział lokali, które zniknęły z cenników w ostatnich tygodniach. Dane z Liamo, Kraków.</p></div>
+</div>
+</section>
+<section class="band" id="s-cennik">
+<div class="w feat rev">
+<div><p class="eye">Kontrola cennika</p><h2>Poprawiasz ceny tam, gdzie to ma sens, a nie wszędzie.</h2><p class="lead" style="margin:16px 0 0">Każdy Twój lokal porównujemy z podobnymi lokalami konkurencji w promieniu 2 km. Dostajesz listę lokali, które są droższe od rynku i długo stoją, oraz tych, które sprzedajesz za tanio.</p><p class="ex">Przykład: „Lokal 361 stoi 256 dni i jest o 18,5% droższy od 127 podobnych lokali.”</p></div>
+<div class="panel"><div class="ph"><strong>Lista do korekty</strong></div><div class="lst cmpL"><div class="li">Lokal 361<b class="tr td">+18,5% · 256 dni</b></div><div class="li">Lokal 214<b class="tr td">+9,1% · 131 dni</b></div><div class="li">Lokal 118<b class="tr tu">−6,4% · sprzedaje się za tanio</b></div></div><p class="src">Przykładowe dane.</p></div>
+</div>
+</section>
+<section class="band sand" id="s-karta">
+<div class="w feat">
+<div><p class="eye">Karta handlowca</p><h2>Handlowiec ma odpowiedź, zanim klient skończy zdanie.</h2><p class="lead" style="margin:16px 0 0">Klient mówi „tam jest taniej”. Handlowiec wybiera inwestycję konkurenta i w 10 sekund ma porównanie całkowitego kosztu z parkingiem, standardu, otoczenia i gotowe odpowiedzi na sześć typowych obiekcji.</p><p class="ex">Przykład: „Konkurent od 20.11 podniósł ceny 69 z 81 lokali, średnio o 2%. Ta różnica szybko się zmniejszy.”</p></div>
+<div class="panel"><div class="ph"><strong>Porównanie z parkingiem</strong></div><div class="lst cmpL"><div class="li">Twój lokal<span>z parkingiem</span></div><div class="li">Konkurent<span>z parkingiem</span></div><div class="li">Różnica w zł<b class="tr tu">liczona automatycznie</b></div></div><div class="chips"><span>Taniej</span><span>Szybciej</span><span>Standard</span><span>Lokalizacja</span><span>Promocja</span><span>Poczekam</span></div></div>
+</div>
+</section>
+<section class="band" id="s-alerty">
+<div class="w feat rev">
+<div><p class="eye">Alerty</p><h2>Dowiadujesz się pierwszy, a nie ostatni.</h2><p class="lead" style="margin:16px 0 0">Obniżka cen u sąsiada, nowa inwestycja w okolicy, wyprzedany segment, nowa promocja albo kampania. Tylko to, co dotyczy Twoich inwestycji, bez szumu z całego miasta.</p></div>
+<div class="panel"><div class="ph"><strong>Alerty</strong><small>Kraków, 14.12</small></div><div class="lst"><div class="li"><span class="tr td">Obniżka</span>Do 13,5% na 21 lokalach w Swoszowicach<span>od 4.12</span></div><div class="li"><span class="tr tw">Nowe</span>25 nowych pozycji w ofercie<span>od 4.12</span></div><div class="li"><span class="tr tn">Oferta</span>75 lokali zniknęło z oferty<span>14.12</span></div><div class="li"><span class="tr tu">Promocja</span>31 promocji ruszyło w grudniu<span>13.12</span></div></div><p class="src">Dane z Liamo, Kraków.</p></div>
+</div>
+</section>
+<section class="band sand" id="s-raport">
+<div class="w feat">
+<div><p class="eye">Raport tygodniowy</p><h2>Poniedziałkowe spotkanie zarządu przygotowane w zero minut.</h2><p class="lead" style="margin:16px 0 0">Jedna strona: trzy wnioski z liczbami, Twoje inwestycje na tle okolicy, ruchy konkurencji i alerty tygodnia. Gotowe do wysłania mailem.</p></div>
+<div class="panel"><div class="ph"><strong>Raport tygodniowy</strong></div><div class="lst chk"><div class="li">1. Tempo na tle okolicy<b>✓</b></div><div class="li">2. Lokale do korekty<b>✓</b></div><div class="li">3. Ruchy konkurencji<b>✓</b></div><div class="li">Alerty tygodnia<b>✓</b></div></div><a class="btn b1" style="margin-top:16px" href="#poranek">Zobacz przykład</a></div>
+</div>
+</section>
+</div>
+<div id="p-marketing" hidden>
+<header class="band sub">
+<div class="w">
+<p class="eye">Moduł Marketing</p>
+<h1>Każda kampania konkurencji w jednym miejscu<span class="k">.</span></h1>
+<p class="lead">Reklamy z Meta i Google, mapa przekazów, kalendarz promocji i profil konkurenta. Przykłady na danych z Krakowa, stan na 13.12.2026.</p>
+<div class="kp">
+<div><b>3363</b><span>reklam konkurencji z Meta i Google</span></div>
+<div><b>2031</b><span>reklam aktywnych teraz</span></div>
+<div><b>45</b><span>deweloperów z kampaniami</span></div>
+<div><b>99</b><span>promocji zebranych z rynku</span></div>
+</div>
+</div>
+</header>
+<section class="band sand" id="m-reklamy">
+<div class="w feat">
+<div><p class="eye">Reklamy konkurencji</p><h2>Wszystkie kampanie w jednym miejscu.</h2><p class="lead" style="margin:16px 0 0">Liamo zbiera reklamy z Biblioteki reklam Meta i Centrum przejrzystości reklam Google. Widzisz kreacje, teksty, czas emisji i liczbę wersji, filtrujesz po deweloperze i temacie.</p><p class="ex">W Krakowie: 1012 reklam w Meta i 2351 w Google. 1762 to grafiki, 922 reklamy tekstowe, 588 wideo i 91 karuzel.</p></div>
+<div class="panel"><div class="ph"><strong>Galeria reklam</strong></div><div class="gal"><div>Mieszkania od 804 tys. zł</div><div>Parking za 1 zł</div><div>Zieleń tuż za oknem</div></div><div class="chips"><span>Meta</span><span>Google</span><span>Deweloper ▾</span><span>Przekaz ▾</span></div><p class="src">Kafelki poglądowe. Prawdziwe kreacje konkurencji widzą tylko klienci Liamo.</p></div>
+</div>
+</section>
+<section class="band" id="m-przekazy">
+<div class="w feat rev">
+<div><p class="eye">Mapa przekazów</p><h2>Znajdziesz temat, którego nikt nie zajął.</h2><p class="lead" style="margin:16px 0 0">Każdą reklamę przypisujemy do przekazu: cena, finansowanie, lokalizacja, zieleń, premium, rodzina. Od razu widać, gdzie jest tłoczno, a gdzie Twoja kampania będzie jedyna.</p><p class="ex">W Krakowie o finansowaniu mówi tylko 51 reklam, o lokalizacji 574. Tu kampania o finansowaniu będzie prawie sama.</p></div>
+<div class="panel"><div class="ph"><strong>Przekazy w reklamach</strong><small>liczba reklam</small></div><div class="bars"><div class="bar"><small>Lokalizacja</small><i><s style="width:100%"></s></i><b>574</b></div><div class="bar"><small>Zieleń i natura</small><i><s style="width:91%"></s></i><b>521</b></div><div class="bar"><small>Premium i design</small><i><s style="width:82%"></s></i><b>473</b></div><div class="bar"><small>Gotowe od ręki</small><i><s style="width:60%"></s></i><b>344</b></div><div class="bar"><small>Cena i rabat</small><i><s style="width:52%"></s></i><b>297</b></div><div class="bar"><small>Gratisy i bonusy</small><i><s style="width:31%"></s></i><b>178</b></div><div class="bar"><small>Rodzina</small><i><s style="width:30%"></s></i><b>174</b></div><div class="bar"><small>Sezon (święta)</small><i><s style="width:25%"></s></i><b>142</b></div><div class="bar"><small>Wydarzenia</small><i><s style="width:20%"></s></i><b>116</b></div><div class="bar"><small>Inwestycja i najem</small><i><s style="width:15%"></s></i><b>85</b></div><div class="bar"><small>Eko i technologia</small><i><s style="width:13%"></s></i><b>72</b></div><div class="bar me"><small>Finansowanie</small><i><s style="width:9%"></s></i><b>51</b></div></div><p class="src">Reklama może mieć kilka przekazów. Dane z Liamo, Kraków.</p></div>
+</div>
+</section>
+<section class="band sand" id="m-promocje">
+<div class="w feat">
+<div><p class="eye">Kalendarz promocji</p><h2>Wiesz, kiedy sąsiad rusza z rabatem.</h2><p class="lead" style="margin:16px 0 0">Liamo zbiera promocje ze stron deweloperów: rabaty, parking za 1 zł, harmonogramy płatności, wykończenie w cenie. Widzisz, od kiedy trwają i do kiedy, więc swoją akcję planujesz z wyprzedzeniem.</p><p class="ex">W grudniu ruszyło 31 promocji. Najczęściej to rabat: 46 z 99 aktywnych akcji.</p></div>
+<div class="panel"><div class="ph"><strong>Rodzaje promocji</strong><small>99 promocji</small></div><div class="bars"><div class="bar"><small>Rabat</small><i><s style="width:100%"></s></i><b>46</b></div><div class="bar"><small>Parking gratis lub za 1 zł</small><i><s style="width:54%"></s></i><b>25</b></div><div class="bar"><small>Harmonogram płatności</small><i><s style="width:26%"></s></i><b>12</b></div><div class="bar"><small>Cena promocyjna</small><i><s style="width:24%"></s></i><b>11</b></div><div class="bar"><small>Wykończenie</small><i><s style="width:22%"></s></i><b>10</b></div><div class="bar"><small>Polecenia lub konkurs</small><i><s style="width:17%"></s></i><b>8</b></div><div class="bar"><small>Dzień otwarty</small><i><s style="width:15%"></s></i><b>7</b></div></div><p class="src">Promocja może łączyć kilka rodzajów. Dane z Liamo, Kraków.</p></div>
+</div>
+</section>
+<section class="band" id="m-profil">
+<div class="w feat rev">
+<div><p class="eye">Profil konkurenta</p><h2>Cała komunikacja rywala na jednej karcie.</h2><p class="lead" style="margin:16px 0 0">Inwestycje, liczba reklam, ulubione przekazy i aktywne promocje jednego dewelopera. Przed planowaniem kampanii albo spotkaniem z agencją masz gotowy obraz.</p></div>
+<div class="panel"><div class="ph"><strong>Deweloper A</strong><small>przykładowe dane</small></div><div class="lst cmpL"><div class="li">Inwestycje w ofercie<b>6</b></div><div class="li">Reklamy w Meta, ostatnie 30 dni<b>92</b></div><div class="li">Główny przekaz<b class="tr tn">Premium i design</b></div><div class="li">Aktywne promocje<b class="tr tw">Parking za 1 zł</b></div></div></div>
+</div>
+</section>
+<section class="band dark" id="m-brief">
+<div class="w mo">
+<div><p class="eye">Dla specjalisty lub agencji</p><h2>Benchmark na brief w 15 minut<span class="k">.</span></h2>
+<p class="lead" style="margin:16px 0 28px">Zamiast godzin w bibliotekach reklam: galeria z filtrami, mapa przekazów i kalendarz promocji w jednym miejscu.</p>
+<a class="btn b1" href="#demo">Umów demo</a></div>
+<div class="lst">
+<div class="li"><span class="tr tn">1</span>Filtrujesz reklamy po deweloperze i przekazie<span>Meta, Google</span></div>
+<div class="li"><span class="tr tn">2</span>Sprawdzasz, które tematy są zajęte<span>12 przekazów</span></div>
+<div class="li"><span class="tr tn">3</span>Wybierasz moment na swoją akcję<span>99 promocji</span></div>
 </div>
 </div>
 </section>
-
 </div>
-
 <div id="cennik" hidden>
 <section class="band">
 <div class="w">
-<div class="prh"><p class="eye">Cennik</p><h1>Jeden abonament zamiast godzin przeglądania portali<span class="k">.</span></h1>
-<p class="lead">Płacisz co miesiąc, bez wdrożenia i instalacji. Wybierz pakiet na miarę zespołu.</p></div>
-<div class="plans"><div class="plan"><div class="top"><h3>Start</h3></div><p class="for">Dla sprzedaży, która chce widzieć, co robi konkurencja obok.</p><p class="price">990 zł<small> / mies. netto</small></p><ul><li>Mapa i karta każdej inwestycji</li><li>Ceny i promocje konkurencji na bieżąco</li><li>Ranking dzielnic</li><li>Co tydzień e-mail: co zmieniło się w promieniu 2 km</li></ul><a class="btn b2" href="#demo">Umów demo</a></div><div class="plan rec"><div class="top"><h3>Pro</h3><span class="tr tw">Polecany</span></div><p class="for">Dla firm, które reagują na rynek tego samego dnia.</p><p class="price">1 990 zł<small> / mies. netto</small></p><ul><li class="inc">Wszystko ze Start, a do tego:</li><li>Alerty codziennie o 6:30: obniżki, nowe inwestycje, nowe etapy</li><li>Ranking zalegających lokali z rekomendacją promocji</li><li>Kontrola cennika i eksport danych</li><li>Miesięczny raport dla zarządu</li></ul><a class="btn b1" href="#demo">Zacznij od pilotażu</a></div><div class="plan"><div class="top"><h3>Zarząd i bank</h3></div><p class="for">Dla zarządu, banku finansującego i inwestora.</p><p class="price">2 990 zł<small> / mies. netto</small></p><ul><li class="inc">Wszystko z Pro, a do tego:</li><li>Raport kwartalny dla banku lub inwestora</li><li>Analiza gruntu: ceny i rotacja wokół działki</li></ul><a class="btn b2" href="#demo">Umów demo</a></div></div>
-<p class="vat">Ceny netto, do których doliczamy VAT.</p>
-</div>
-</section>
-<section class="band sand">
-<div class="w">
-<p class="eye">Dodatki</p><h2>Dobierz, gdy potrzebujesz więcej<span class="k">.</span></h2>
-<div class="adds">
-<div class="add"><h3>Porównywarka dla biura sprzedaży</h3><b>+490 zł / mies.</b><p>Karty konkurencji dla handlowców i podpowiedzi AI do rozmowy z klientem. Dla całej firmy 990 zł.</p></div>
-<div class="add"><h3>Raport jednorazowy</h3><b>3–5 tys. zł</b><p>Analiza gruntu albo rynku pod jedną decyzję, bez abonamentu.</p></div>
-<div class="add"><h3>Enterprise i API</h3><b>od 4 900 zł / mies.</b><p>Dane surowe, inne miasta i raporty pod Twoją marką.</p></div>
+<p class="eye">Cennik</p>
+<h1>Pakiety<span class="k">.</span></h1>
+<p class="lead" style="margin-top:16px">Od narzędzia dla zespołu handlowego po pełny obraz rynku dla zarządu. Ceny za jedno miasto i miesiąc, netto.</p>
+<div class="plans"><div class="plan"><h3>Handlowiec</h3><p class="sub2">Zespół sprzedaży</p><p class="for">Każda rozmowa z klientem przygotowana w 10 sekund.</p><p class="price">990 zł</p><p class="sub2" style="margin-top:-10px">netto / miasto / miesiąc</p><a class="btn b2" href="#demo">Umów demo</a></div><div class="plan"><h3>Sprzedaż</h3><p class="sub2">Dział sprzedaży z managerem</p><p class="for">Ceny, tempo i ruchy konkurencji pod kontrolą managera.</p><p class="price">2490 zł</p><p class="sub2" style="margin-top:-10px">netto / miasto / miesiąc</p><a class="btn b2" href="#demo">Umów demo</a></div><div class="plan rec"><span class="tr tw badge">Najczęściej wybierany</span><h3>Pełny Radar</h3><p class="sub2">Sprzedaż i marketing</p><p class="for">Sprzedaż i marketing patrzą na te same dane.</p><p class="price">3990 zł</p><p class="sub2" style="margin-top:-10px">netto / miasto / miesiąc</p><a class="btn b1" href="#demo">Umów demo</a></div><div class="plan"><h3>Zarząd</h3><p class="sub2">Grupa deweloperska, kilka miast</p><p class="for">Cały rynek, wszystkie miasta, jeden raport na posiedzenie.</p><p class="price txt">Wycena indywidualna</p><p class="sub2" style="margin-top:-10px">dla grupy deweloperskiej</p><a class="btn b2" href="#demo">Umów demo</a></div></div>
+<div class="tbw"><table class="cmp"><thead><tr><th></th><th>Handlowiec</th><th>Sprzedaż</th><th class="rc">Pełny Radar</th><th>Zarząd</th></tr></thead><tbody><tr><td>Karta handlowca</td><td class="y">✓</td><td class="y">✓</td><td class="y rc">✓</td><td class="y">✓</td></tr><tr><td>Tempo sprzedaży i kontrola cennika</td><td>–</td><td class="y">✓</td><td class="y rc">✓</td><td class="y">✓</td></tr><tr><td>Alerty i raport tygodniowy</td><td>–</td><td class="y">✓</td><td class="y rc">✓</td><td class="y">✓</td></tr><tr><td>Reklamy, przekazy, promocje, profil konkurenta</td><td>–</td><td>–</td><td class="y rc">✓</td><td class="y">✓</td></tr><tr><td>Miasta</td><td>1</td><td>1</td><td class="rc">1</td><td>wiele</td></tr><tr><td>Użytkownicy</td><td>do 10</td><td>do 15</td><td class="rc">do 25</td><td>bez limitu</td></tr><tr><td>Eksport danych i raport z logo firmy</td><td>–</td><td>–</td><td class="y rc">✓</td><td class="y">✓</td></tr><tr><td>Kwartalne omówienie rynku z ekspertem</td><td>–</td><td>–</td><td class="rc">–</td><td class="y">✓</td></tr><tr><td>Cena (netto, za miasto i miesiąc)</td><td>990 zł</td><td>2490 zł</td><td class="rc">3990 zł</td><td>wycena indywidualna</td></tr></tbody></table></div>
+<div class="boxes">
+<p><b>14 dni</b> bezpłatnego testu na danych Twojego miasta, bez karty płatniczej.</p>
+<p><b>2 miesiące gratis</b> przy płatności rocznej.</p>
+<p><b>Wdrożenie w jeden dzień:</b> przypisujemy Twoje inwestycje, ustawiamy alerty i szkolimy zespół w 45 minut.</p>
 </div>
 </div>
 </section>
-<section class="band dark">
-<div class="w pilot">
-<div><p class="eye">Pilotaż</p><h2>60 dni pakietu Pro za 1 500 zł netto<span class="k">.</span></h2>
-<p class="lead">Sprawdzasz Liamo na swoich inwestycjach. Liczysz decyzje cenowe podjęte na danych i godziny, które odzyskała sprzedaż.</p></div>
-<a class="btn b1" href="#demo">Zamów pilotaż</a>
+</div>
+
+<section class="band sand" id="faq">
+<div class="w faq">
+<div><p class="eye">Pytania</p><h2>Najczęstsze pytania<span class="k">.</span></h2></div>
+<div>
+<details open><summary>Skąd bierzecie dane?</summary><p>Z cenników, które deweloperzy publikują na dane.gov.pl zgodnie z ustawą o ochronie nabywcy, z publicznych bibliotek reklam Meta i Google oraz ze stron deweloperów. Tylko źródła publiczne i legalne.</p></details>
+<details><summary>Mam analityka. Po co mi Liamo?</summary><p>Analityk zbiera dane dzień lub dwa w tygodniu. Liamo robi to codziennie i oddaje mu czas na wnioski.</p></details>
+<details><summary>Czy to działa w moim mieście?</summary><p>Dziś w Krakowie. Kolejne miasta: Warszawa, Wrocław, Gdańsk, Łódź i Katowice. Zapisz się, a powiadomimy Cię o starcie.</p></details>
+<details><summary>Czy konkurencja zobaczy moje dane?</summary><p>Liamo pokazuje tylko informacje publiczne. Twoje ustawienia, notatki i listę obserwowanych inwestycji widzi wyłącznie Twój zespół.</p></details>
+<details><summary>Jak dokładne jest tempo sprzedaży?</summary><p>Liczymy lokale, które zniknęły z cennika. Część deweloperów zostawia w plikach lokale sprzedane, dlatego oznaczamy inwestycje z niepewnymi danymi i nie wliczamy skoków wynikających ze zmiany pliku.</p></details>
+<details><summary>Ile trwa wdrożenie?</summary><p>Jeden dzień. Nie trzeba nic instalować ani podłączać do Waszych systemów.</p></details>
+</div>
 </div>
 </section>
-</div>
 
 <section class="band cta" id="demo">
 <div class="w">
 <div>
-<h2>Zobacz swój rynek jutro o 6:30.</h2>
-<p class="lead">30 minut demo na danych Twoich inwestycji i Twojej dzielnicy.</p>
+<h2>Konkurencja nie wyśle Ci maila, że obniżyła ceny. Liamo tak.</h2>
+<p class="lead">Zobacz swoje inwestycje na tle rynku w 20 minut.</p>
 </div>
 <form id="f" novalidate>
 <label for="f-name">Imię i nazwisko<input id="f-name" name="name" autocomplete="name"></label>
-<label for="f-firm">Firma<input id="f-firm" name="firm" autocomplete="organization"></label>
-<label for="f-mail">E-mail służbowy<input id="f-mail" name="mail" type="email" autocomplete="email"></label>
-<button class="btn" type="submit">Umów demo</button>
+<label for="f-mail">Służbowy e-mail<input id="f-mail" name="mail" type="email" autocomplete="email"></label>
+<div class="ff"><label for="f-firm">Firma<input id="f-firm" name="firm" autocomplete="organization"></label><label for="f-city">Miasto<input id="f-city" name="city" placeholder="np. Kraków"></label></div>
+<label for="f-tel">Telefon (opcjonalnie)<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label>
+<label for="f-msg">Wiadomość (opcjonalnie)<textarea id="f-msg" name="msg"></textarea></label>
+<button class="btn" type="submit">Umów demo na danych mojej firmy</button>
 <p id="msg" role="status"></p>
 </form>
 </div>
@@ -433,11 +580,12 @@ nav ul a[aria-current]{color:var(--ink);font-weight:700}
 const d=[["Stare Miasto",31874],["Krowodrza",25353],["Grzegórzki",24210],["Prądnik Czerwony",18804],["Bronowice",18045],["Podgórze",17698],["Dębniki",16922],["Prądnik Biały",16028],["Czyżyny",14847],["Bieżanów-Prokocim",14666],["Nowa Huta",13643]];
 const me="Podgórze",mx=d[0][1],fmt=n=>n.toLocaleString("pl-PL");
 document.getElementById("bars").innerHTML=d.map(([n,v])=>`<div class="bar${n===me?" me":""}"><small>${n}</small><i><s style="width:${(v/mx*100).toFixed(1)}%"></s></i><b>${fmt(v)}</b></div>`).join("");
-const home=document.getElementById("home"),pr=document.getElementById("cennik"),cl=document.querySelector('nav a[href="#cennik"]');
+const V=["home","p-sprzedaz","p-marketing","cennik"].map(id=>document.getElementById(id));
 const route=()=>{const h=location.hash.slice(1);let t=null;try{t=h&&document.getElementById(h)}catch(e){}
-const onP=h==="cennik"||(t&&pr.contains(t)),onH=!h||(t&&home.contains(t));
-if(onP){pr.hidden=false;home.hidden=true;cl.setAttribute("aria-current","page");if(h==="cennik")scrollTo(0,0)}
-else if(onH){pr.hidden=true;home.hidden=false;cl.removeAttribute("aria-current");if(t)t.scrollIntoView()}};
+let v=!h?V[0]:V.find(x=>x.id===h)||V.find(x=>t&&x.contains(t));if(!v)return;
+V.forEach(x=>x.hidden=x!==v);
+document.querySelectorAll("nav ul a").forEach(a=>a.getAttribute("href")==="#"+v.id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+if(!h||h===v.id)scrollTo(0,0);else t.scrollIntoView()};
 addEventListener("hashchange",route);route();
 const f=document.getElementById("f"),m=document.getElementById("msg");
 f.addEventListener("submit",e=>{e.preventDefault();const ok=f.elements.mail.value.includes("@");m.textContent=ok?"To wersja robocza strony: formularz jeszcze nie wysyła zgłoszeń.":"Wpisz adres e-mail.";});
